@@ -1,0 +1,238 @@
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\ScoalaApp.csproj.AssemblyReference.cache
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\Avalonia\Resources.Inputs.cache
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\Avalonia\resources
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\ScoalaApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\ScoalaApp.AssemblyInfoInputs.cache
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\ScoalaApp.AssemblyInfo.cs
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\ScoalaApp.csproj.CoreCompileInputs.cache
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\ScoalaApp.sourcelink.json
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\ScoalaApp.exe
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\ScoalaApp.deps.json
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\ScoalaApp.runtimeconfig.json
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\ScoalaApp.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\ScoalaApp.pdb
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Base.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Controls.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.DesignerSupport.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Dialogs.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Markup.Xaml.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Markup.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Metal.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.MicroCom.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.OpenGL.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Vulkan.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Controls.DataGrid.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Desktop.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Fonts.Inter.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.FreeDesktop.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Native.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.ReactiveUI.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Remote.Protocol.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Skia.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Themes.Fluent.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Win32.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.X11.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\BCrypt.Net-Next.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\ClosedXML.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\CommunityToolkit.Mvvm.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Dapper.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\DynamicData.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\ExcelNumberFormat.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\HarfBuzzSharp.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Irony.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\MicroCom.Runtime.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\ReactiveUI.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\SixLabors.Fonts.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\SkiaSharp.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Splat.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\System.IO.Packaging.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\System.Reactive.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Tmds.DBus.Protocol.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\XLParser.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win-arm64\native\av_libglesv2.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win-x64\native\av_libglesv2.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win-x86\native\av_libglesv2.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\osx\native\libAvaloniaNative.dylib
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\linux-arm\native\libHarfBuzzSharp.so
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\linux-arm64\native\libHarfBuzzSharp.so
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libHarfBuzzSharp.so
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\linux-x64\native\libHarfBuzzSharp.so
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\osx\native\libHarfBuzzSharp.dylib
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win-arm64\native\libHarfBuzzSharp.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win-x64\native\libHarfBuzzSharp.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win-x86\native\libHarfBuzzSharp.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\linux-arm\native\libSkiaSharp.so
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\linux-arm64\native\libSkiaSharp.so
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libSkiaSharp.so
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\linux-x64\native\libSkiaSharp.so
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\osx\native\libSkiaSharp.dylib
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win-arm64\native\libSkiaSharp.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win-x64\native\libSkiaSharp.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win-x86\native\libSkiaSharp.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Runtime.Caching.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\Avalonia\ScoalaApp.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\Avalonia\ScoalaApp.pdb
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\refint\Avalonia\ScoalaApp.dll
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\ScoalaApp.csproj.Up2Date
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\ScoalaApp.genruntimeconfig.cache
+C:\Users\samur\Downloads\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\ref\ScoalaApp.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\ScoalaApp.exe
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\ScoalaApp.deps.json
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\ScoalaApp.runtimeconfig.json
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\ScoalaApp.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\ScoalaApp.pdb
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Base.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Controls.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.DesignerSupport.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Dialogs.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Markup.Xaml.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Markup.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Metal.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.MicroCom.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.OpenGL.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Vulkan.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Controls.DataGrid.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Desktop.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Fonts.Inter.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.FreeDesktop.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Native.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.ReactiveUI.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Remote.Protocol.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Skia.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Themes.Fluent.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.Win32.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Avalonia.X11.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\BCrypt.Net-Next.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\ClosedXML.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\CommunityToolkit.Mvvm.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Dapper.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\DynamicData.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\ExcelNumberFormat.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\HarfBuzzSharp.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Irony.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\MicroCom.Runtime.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\ReactiveUI.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\SixLabors.Fonts.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\SkiaSharp.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Splat.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\System.IO.Packaging.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\System.Reactive.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\Tmds.DBus.Protocol.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\XLParser.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win-arm64\native\av_libglesv2.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win-x64\native\av_libglesv2.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win-x86\native\av_libglesv2.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\osx\native\libAvaloniaNative.dylib
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\linux-arm\native\libHarfBuzzSharp.so
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\linux-arm64\native\libHarfBuzzSharp.so
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libHarfBuzzSharp.so
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\linux-x64\native\libHarfBuzzSharp.so
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\osx\native\libHarfBuzzSharp.dylib
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win-arm64\native\libHarfBuzzSharp.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win-x64\native\libHarfBuzzSharp.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win-x86\native\libHarfBuzzSharp.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\linux-arm\native\libSkiaSharp.so
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\linux-arm64\native\libSkiaSharp.so
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\linux-musl-x64\native\libSkiaSharp.so
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\linux-x64\native\libSkiaSharp.so
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\osx\native\libSkiaSharp.dylib
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win-arm64\native\libSkiaSharp.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win-x64\native\libSkiaSharp.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win-x86\native\libSkiaSharp.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Runtime.Caching.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\ScoalaApp.csproj.AssemblyReference.cache
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\Avalonia\Resources.Inputs.cache
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\Avalonia\resources
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\ScoalaApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\ScoalaApp.AssemblyInfoInputs.cache
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\ScoalaApp.AssemblyInfo.cs
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\ScoalaApp.csproj.CoreCompileInputs.cache
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\ScoalaApp.sourcelink.json
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\Avalonia\ScoalaApp.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\Avalonia\ScoalaApp.pdb
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\refint\Avalonia\ScoalaApp.dll
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\ScoalaApp.csproj.Up2Date
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\ScoalaApp.genruntimeconfig.cache
+C:\Users\samur\Downloads\ScoalaApp_Fixed (4)\ScoalaApp_Avalonia_P2331\ScoalaApp\obj\Debug\net8.0\ref\ScoalaApp.dll

@@ -1,0 +1,208 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:ScoalaApp.ViewModels"
+        x:Class="ScoalaApp.Views.LoginWindow"
+        x:DataType="vm:LoginViewModel"
+        Title="ScoalaDB" Width="860" Height="520"
+        WindowStartupLocation="CenterScreen"
+        CanResize="False" SystemDecorations="Full">
+
+    <Window.Background>
+        <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,100%">
+            <GradientStop Color="#0C0F0A" Offset="0"/>
+            <GradientStop Color="#0E1209" Offset="1"/>
+        </LinearGradientBrush>
+    </Window.Background>
+
+    <Window.Styles>
+        <Style Selector="TextBox.inp">
+            <Setter Property="Background"      Value="#141A10"/>
+            <Setter Property="Foreground"      Value="#ECFDF0"/>
+            <Setter Property="BorderBrush"     Value="#1E3A18"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="CornerRadius"    Value="8"/>
+            <Setter Property="Padding"         Value="14,11"/>
+            <Setter Property="FontSize"        Value="14"/>
+            <Setter Property="Height"          Value="44"/>
+            <Setter Property="FontFamily"      Value="{StaticResource FontMain}"/>
+        </Style>
+        <Style Selector="TextBox.inp:focus">
+            <Setter Property="BorderBrush" Value="#4ADE80"/>
+        </Style>
+    </Window.Styles>
+
+    <!-- 2 coloane: info stanga + form dreapta -->
+    <Grid ColumnDefinitions="*,400">
+
+        <!-- STANGA: branding / info -->
+        <Border Grid.Column="0" Padding="50,40">
+            <Border.Background>
+                <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,100%">
+                    <GradientStop Color="#0E1209" Offset="0"/>
+                    <GradientStop Color="#111608" Offset="1"/>
+                </LinearGradientBrush>
+            </Border.Background>
+            <!-- Glow decorativ -->
+            <Panel>
+                <Ellipse Width="300" Height="300" HorizontalAlignment="Left" VerticalAlignment="Bottom"
+                         Margin="-100,0,0,100" Opacity="0.05">
+                    <Ellipse.Fill>
+                        <RadialGradientBrush>
+                            <GradientStop Color="#4ADE80" Offset="0"/>
+                            <GradientStop Color="Transparent" Offset="1"/>
+                        </RadialGradientBrush>
+                    </Ellipse.Fill>
+                </Ellipse>
+                <StackPanel VerticalAlignment="Center" Spacing="20">
+                    <Border Width="56" Height="56" CornerRadius="18" HorizontalAlignment="Left">
+                        <Border.Background>
+                            <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,100%">
+                                <GradientStop Color="#4ADE80" Offset="0"/>
+                                <GradientStop Color="#FBBF24" Offset="1"/>
+                            </LinearGradientBrush>
+                        </Border.Background>
+                        <Border.Effect>
+                            <DropShadowEffect Color="#4ADE80" BlurRadius="22" OffsetX="0" OffsetY="4" Opacity="0.4"/>
+                        </Border.Effect>
+                        <TextBlock Text="S" FontSize="26" FontWeight="Black"
+                                   FontFamily="{StaticResource FontMain}"
+                                   Foreground="#0C0F0A"
+                                   HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    </Border>
+
+                    <StackPanel Spacing="6">
+                        <TextBlock FontSize="28" FontWeight="Bold"
+                                   FontFamily="{StaticResource FontMain}">
+                            <Run Text="Scoala" Foreground="#ECFDF0"/>
+                            <Run Text="DB" Foreground="#4ADE80"/>
+                        </TextBlock>
+                        <TextBlock Text="Sistem de Gestiune Academică" FontSize="14"
+                                   FontFamily="{StaticResource FontMain}" Foreground="#365314"/>
+                    </StackPanel>
+
+                    <Border Height="1" Width="80" HorizontalAlignment="Left">
+                        <Border.Background>
+                            <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,0%">
+                                <GradientStop Color="#4ADE80" Offset="0"/>
+                                <GradientStop Color="Transparent" Offset="1"/>
+                            </LinearGradientBrush>
+                        </Border.Background>
+                    </Border>
+
+                    <StackPanel Spacing="12">
+                        <StackPanel Orientation="Horizontal" Spacing="10">
+                            <Border Width="6" Height="6" CornerRadius="3" Background="#4ADE80" VerticalAlignment="Center"/>
+                            <TextBlock Text="Gestiune studenți și grupe" FontSize="13"
+                                       FontFamily="{StaticResource FontMain}" Foreground="#86EFAC"/>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal" Spacing="10">
+                            <Border Width="6" Height="6" CornerRadius="3" Background="#FBBF24" VerticalAlignment="Center"/>
+                            <TextBlock Text="Medii semestriale și absențe" FontSize="13"
+                                       FontFamily="{StaticResource FontMain}" Foreground="#86EFAC"/>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal" Spacing="10">
+                            <Border Width="6" Height="6" CornerRadius="3" Background="#F97316" VerticalAlignment="Center"/>
+                            <TextBlock Text="Export Word &amp; Excel" FontSize="13"
+                                       FontFamily="{StaticResource FontMain}" Foreground="#86EFAC"/>
+                        </StackPanel>
+                    </StackPanel>
+
+                    <TextBlock Text="Practica Tehnologică · P-2331" FontSize="11"
+                               FontFamily="{StaticResource FontMain}" Foreground="#2D4A1E"
+                               Margin="0,10,0,0"/>
+                </StackPanel>
+            </Panel>
+        </Border>
+
+        <!-- DREAPTA: form login -->
+        <Border Grid.Column="1" Padding="40,50" BorderThickness="1,0,0,0" BorderBrush="#1A2E10">
+            <Border.Background>
+                <LinearGradientBrush StartPoint="0%,0%" EndPoint="0%,100%">
+                    <GradientStop Color="#141A10" Offset="0"/>
+                    <GradientStop Color="#111408" Offset="1"/>
+                </LinearGradientBrush>
+            </Border.Background>
+            <StackPanel VerticalAlignment="Center" Spacing="0">
+
+                <TextBlock Text="Bun venit!" FontSize="22" FontWeight="Bold"
+                           FontFamily="{StaticResource FontMain}" Foreground="#ECFDF0"
+                           Margin="0,0,0,4"/>
+                <TextBlock Text="Autentifică-te pentru a continua" FontSize="12"
+                           FontFamily="{StaticResource FontMain}" Foreground="#365314"
+                           Margin="0,0,0,28"/>
+
+                <!-- Username -->
+                <TextBlock Text="Username" FontSize="11" FontWeight="SemiBold"
+                           FontFamily="{StaticResource FontMain}" Foreground="#4ADE80"
+                           Margin="0,0,0,6"/>
+                <TextBox Classes="inp" Text="{Binding Username}" Watermark="ex: admin"
+                         Margin="0,0,0,16"/>
+
+                <!-- Parola -->
+                <TextBlock Text="Parolă" FontSize="11" FontWeight="SemiBold"
+                           FontFamily="{StaticResource FontMain}" Foreground="#4ADE80"
+                           Margin="0,0,0,6"/>
+                <TextBox Classes="inp" Text="{Binding Password}"
+                         PasswordChar="●" Watermark="Introdu parola..."
+                         Margin="0,0,0,8"/>
+
+                <!-- Eroare -->
+                <Border Height="24" Margin="0,0,0,14">
+                    <TextBlock Text="{Binding ErrorMessage}" FontSize="12"
+                               FontFamily="{StaticResource FontMain}"
+                               Foreground="#F87171" VerticalAlignment="Center"
+                               IsVisible="{Binding HasError}"/>
+                </Border>
+
+                <!-- BUTON - jos, full width -->
+                <Button Command="{Binding LoginCommand}"
+                        HorizontalAlignment="Stretch" HorizontalContentAlignment="Center"
+                        Height="44" CornerRadius="8" Cursor="Hand"
+                        IsEnabled="{Binding !IsLoading}">
+                    <Button.Background>
+                        <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,0%">
+                            <GradientStop Color="#4ADE80" Offset="0"/>
+                            <GradientStop Color="#22C55E" Offset="1"/>
+                        </LinearGradientBrush>
+                    </Button.Background>
+                    <Button.Styles>
+                        <Style Selector="Button:pointerover /template/ ContentPresenter">
+                            <Setter Property="Opacity" Value="0.85"/>
+                        </Style>
+                        <Style Selector="Button:pressed /template/ ContentPresenter">
+                            <Setter Property="RenderTransform" Value="scale(0.98)"/>
+                        </Style>
+                    </Button.Styles>
+                    <StackPanel Orientation="Horizontal" Spacing="8">
+                        <TextBlock Text="Autentificare" FontSize="14" FontWeight="Bold"
+                                   FontFamily="{StaticResource FontMain}" Foreground="#0C0F0A"/>
+                        <TextBlock Text="→" FontSize="14" FontWeight="Bold" Foreground="#0C0F0A"/>
+                    </StackPanel>
+                </Button>
+
+                <TextBlock Text="⏳ Se verifică..." FontSize="12" FontFamily="{StaticResource FontMain}"
+                           Foreground="#365314" HorizontalAlignment="Center"
+                           Margin="0,10,0,0" IsVisible="{Binding IsLoading}"/>
+
+                <!-- Credentiale test -->
+                <Border Margin="0,20,0,0" Padding="14,11" CornerRadius="8"
+                        Background="#0C0F0A" BorderThickness="1" BorderBrush="#1A2E10">
+                    <Grid ColumnDefinitions="*,*">
+                        <StackPanel Spacing="3">
+                            <TextBlock Text="admin" FontSize="13" FontWeight="SemiBold"
+                                       FontFamily="{StaticResource FontMain}" Foreground="#4ADE80"/>
+                            <TextBlock Text="admin123" FontSize="11"
+                                       FontFamily="{StaticResource FontMain}" Foreground="#365314"/>
+                        </StackPanel>
+                        <StackPanel Grid.Column="1" Spacing="3">
+                            <TextBlock Text="profesor1" FontSize="13" FontWeight="SemiBold"
+                                       FontFamily="{StaticResource FontMain}" Foreground="#86EFAC"/>
+                            <TextBlock Text="prof123" FontSize="11"
+                                       FontFamily="{StaticResource FontMain}" Foreground="#365314"/>
+                        </StackPanel>
+                    </Grid>
+                </Border>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

@@ -1,0 +1,77 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- FUNDAL (Dark Blues) -->
+    <SolidColorBrush x:Key="BrushBgDeep"        Color="#0A1128"/>
+    <SolidColorBrush x:Key="BrushBgCard"        Color="#0F1A3A"/>
+    <SolidColorBrush x:Key="BrushBgPanel"       Color="#16224D"/>
+    <SolidColorBrush x:Key="BrushBgHover"       Color="#1D2F60"/>
+
+    <!-- ACCENT PRINCIPAL — vibrant medium blue -->
+    <SolidColorBrush x:Key="BrushAccent"        Color="#2B6EF0"/>
+    <SolidColorBrush x:Key="BrushAccentDim"     Color="#1E4EB0"/>
+    <SolidColorBrush x:Key="BrushAccentGlow"    Color="#2B6EF022"/>
+
+    <!-- ACCENT SECUNDAR — light sky blue (replaces "Purple") -->
+    <SolidColorBrush x:Key="BrushPurple"        Color="#48B7FF"/>
+    <SolidColorBrush x:Key="BrushPurpleGlow"    Color="#48B7FF22"/>
+
+    <!-- ACCENT TERTIAR — deep indigo blue (replaces "Gold") -->
+    <SolidColorBrush x:Key="BrushGold"          Color="#3C5A9F"/>
+    <SolidColorBrush x:Key="BrushGoldGlow"      Color="#3C5A9F22"/>
+
+    <!-- STATUS — both replaced with blue tones -->
+    <SolidColorBrush x:Key="BrushGreen"         Color="#2B98F0"/>   <!-- bright blue -->
+    <SolidColorBrush x:Key="BrushGreenGlow"     Color="#2B98F022"/>
+    <SolidColorBrush x:Key="BrushRed"           Color="#1C4E8C"/>   <!-- darker blue -->
+    <SolidColorBrush x:Key="BrushRedGlow"       Color="#1C4E8C22"/>
+
+    <!-- TEXT — cool blue-grey -->
+    <SolidColorBrush x:Key="BrushTextPrimary"   Color="#E0F0FF"/>
+    <SolidColorBrush x:Key="BrushTextSecondary" Color="#8EAFD8"/>
+    <SolidColorBrush x:Key="BrushTextMuted"     Color="#4C6FA0"/>
+
+    <!-- BORDERS -->
+    <SolidColorBrush x:Key="BrushBorder"        Color="#1C2D55"/>
+    <SolidColorBrush x:Key="BrushBorderAccent"  Color="#2B6EF030"/>
+
+    <!-- ─── GRADIENTS (all blue) ─── -->
+    <LinearGradientBrush x:Key="GradSidebar" StartPoint="0%,0%" EndPoint="0%,100%">
+        <GradientStop Color="#0A1128" Offset="0"/>
+        <GradientStop Color="#0C1635" Offset="1"/>
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="GradHeader" StartPoint="0%,0%" EndPoint="100%,0%">
+        <GradientStop Color="#0A1128" Offset="0"/>
+        <GradientStop Color="#0E1A3E" Offset="1"/>
+    </LinearGradientBrush>
+
+    <!-- Logo: medium blue → light blue -->
+    <LinearGradientBrush x:Key="GradLogo" StartPoint="0%,0%" EndPoint="100%,100%">
+        <GradientStop Color="#2B6EF0" Offset="0"/>
+        <GradientStop Color="#48B7FF" Offset="1"/>
+    </LinearGradientBrush>
+
+    <!-- Card backgrounds: blue for some, purple for others -->
+    <LinearGradientBrush x:Key="GradCardCyan" StartPoint="0%,0%" EndPoint="100%,100%">
+        <GradientStop Color="#023e8a" Offset="0"/>
+        <GradientStop Color="#0077b6" Offset="1"/>
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="GradCardPurple" StartPoint="0%,0%" EndPoint="100%,100%">
+        <GradientStop Color="#0096c7" Offset="0"/>
+        <GradientStop Color="#00b4d8" Offset="1"/>
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="GradCardGreen" StartPoint="0%,0%" EndPoint="100%,100%">
+        <GradientStop Color="#48cae4" Offset="0"/>
+        <GradientStop Color="#90e0ef" Offset="1"/>
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="GradCardRed" StartPoint="0%,0%" EndPoint="100%,100%">
+        <GradientStop Color="#ade8f4" Offset="0"/>
+        <GradientStop Color="#ade8f4" Offset="1"/>
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="GradCardGold" StartPoint="0%,0%" EndPoint="100%,100%">
+        <GradientStop Color="#caf0f8" Offset="0"/>
+        <GradientStop Color="#1d3557" Offset="1"/>
+    </LinearGradientBrush>
+    <FontFamily x:Key="FontMain">avares://Avalonia.Fonts.Inter/Assets#Inter</FontFamily>
+</ResourceDictionary>

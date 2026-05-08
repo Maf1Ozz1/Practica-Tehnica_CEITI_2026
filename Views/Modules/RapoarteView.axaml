@@ -1,0 +1,61 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:ScoalaApp.ViewModels"
+             x:Class="ScoalaApp.Views.Modules.RapoarteView"
+             x:DataType="vm:RapoarteViewModel">
+    <Grid RowDefinitions="Auto,*,Auto">
+        <Border Grid.Row="0" Padding="20,11" Background="#0E1209" BorderThickness="0,0,0,1" BorderBrush="#1A2E10">
+            <Grid ColumnDefinitions="*,Auto">
+                <StackPanel Orientation="Horizontal" Spacing="10">
+                    <TextBlock Text="An:" FontSize="11" Foreground="#365314" VerticalAlignment="Center"/>
+                    <TextBox Text="{Binding AnAcademic}" Width="86" Height="30" Background="#141A10" Foreground="#ECFDF0" BorderBrush="#1E3A18" CornerRadius="6" FontSize="12"/>
+                    <TextBlock Text="Sem:" FontSize="11" Foreground="#365314" VerticalAlignment="Center"/>
+                    <NumericUpDown Value="{Binding Semestru}" Minimum="1" Maximum="10" Width="68" Height="30" Background="#141A10" Foreground="#ECFDF0" BorderBrush="#1E3A18" FontSize="12"/>
+                    <Button Content="🔄  Reîncarcă" Command="{Binding LoadCommand}" Background="#141A10" Foreground="#86EFAC" BorderBrush="#1E3A18" BorderThickness="1" CornerRadius="7" Height="30" Padding="12,0" FontSize="12" FontFamily="{StaticResource FontMain}" Cursor="Hand"/>
+                </StackPanel>
+                <!-- Butoane export DREAPTA -->
+                <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="8">
+                    <Button Content="📊  Export Excel" Command="{Binding ExportExcelCommand}"
+                            CornerRadius="7" Height="34" Padding="16,0" FontSize="12" FontWeight="Bold"
+                            FontFamily="{StaticResource FontMain}" Cursor="Hand">
+                        <Button.Background>
+                            <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,0%">
+                                <GradientStop Color="#4ADE80" Offset="0"/>
+                                <GradientStop Color="#22C55E" Offset="1"/>
+                            </LinearGradientBrush>
+                        </Button.Background>
+                        <Button.Foreground>#0C0F0A</Button.Foreground>
+                    </Button>
+                    <Button Content="📄  Export Word" Command="{Binding ExportWordCommand}"
+                            Background="#FBBF2415" Foreground="#FBBF24"
+                            BorderBrush="#FBBF2440" BorderThickness="1"
+                            CornerRadius="7" Height="34" Padding="16,0" FontSize="12" FontWeight="Bold"
+                            FontFamily="{StaticResource FontMain}" Cursor="Hand"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+        <Grid Grid.Row="1">
+            <DataGrid ItemsSource="{Binding DataExport}" AutoGenerateColumns="False" IsReadOnly="True" Background="#0C0F0A" RowBackground="#0E1209" GridLinesVisibility="Horizontal" HorizontalGridLinesBrush="#1A2E10">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Cod"          Binding="{Binding CodStudent}"   Width="110"/>
+                    <DataGridTextColumn Header="Prenume"      Binding="{Binding Prenume}"      Width="150"/>
+                    <DataGridTextColumn Header="Nume"         Binding="{Binding Nume}"         Width="150"/>
+                    <DataGridTextColumn Header="Grupă"        Binding="{Binding Grupa}"        Width="100"/>
+                    <DataGridTextColumn Header="Medie"        Binding="{Binding Medie, StringFormat={}{0:F2}}" Width="90"/>
+                    <DataGridTextColumn Header="Abs. nemot."  Binding="{Binding OreAbsenteNm}" Width="110"/>
+                    <DataGridTextColumn Header="Semestru"     Binding="{Binding Semestru}"     Width="90"/>
+                </DataGrid.Columns>
+            </DataGrid>
+            <Border IsVisible="{Binding IsLoading}" Background="#B3000000">
+                <TextBlock Text="⏳  Se încarcă..." FontSize="14" Foreground="#4ADE80" FontFamily="{StaticResource FontMain}" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+        </Grid>
+        <Border Grid.Row="2" Padding="20,7" Background="#0A0D08" BorderThickness="0,1,0,0" BorderBrush="#1A2E10"
+                IsVisible="{Binding StatusMsg, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
+            <StackPanel Orientation="Horizontal" Spacing="8">
+                <Ellipse Width="6" Height="6" Fill="#4ADE80" VerticalAlignment="Center"/>
+                <TextBlock Text="{Binding StatusMsg}" FontSize="12" FontFamily="{StaticResource FontMain}" Foreground="#4ADE80"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</UserControl>

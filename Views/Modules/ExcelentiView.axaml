@@ -1,0 +1,49 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:ScoalaApp.ViewModels"
+             x:Class="ScoalaApp.Views.Modules.ExcelentiView"
+             x:DataType="vm:ExcelentiViewModel">
+    <Grid RowDefinitions="Auto,Auto,*">
+        <Border Grid.Row="0" Padding="20,11" Background="#0E1209" BorderThickness="0,0,0,1" BorderBrush="#1A2E10">
+            <Grid ColumnDefinitions="Auto,*,Auto">
+                <Border Grid.Column="0" Padding="10,0" CornerRadius="7" Background="#34D39915" BorderThickness="1" BorderBrush="#34D39940">
+                    <TextBlock Text="⭐ Studenți Excelenți" FontSize="12" FontWeight="SemiBold" FontFamily="{StaticResource FontMain}" Foreground="#34D399" VerticalAlignment="Center" Height="30"/>
+                </Border>
+                <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="10" Margin="14,0" VerticalAlignment="Center">
+                    <TextBlock Text="An:" FontSize="11" Foreground="#365314" VerticalAlignment="Center"/>
+                    <TextBox Text="{Binding AnAcademic}" Width="86" Height="30" Background="#141A10" Foreground="#ECFDF0" BorderBrush="#1E3A18" CornerRadius="6" FontSize="12"/>
+                    <TextBlock Text="Sem:" FontSize="11" Foreground="#365314" VerticalAlignment="Center"/>
+                    <NumericUpDown Value="{Binding Semestru}" Minimum="1" Maximum="10" Width="68" Height="30" Background="#141A10" Foreground="#ECFDF0" BorderBrush="#1E3A18" FontSize="12"/>
+                </StackPanel>
+                <Button Grid.Column="2" Content="🔄  Reîncarcă" Command="{Binding LoadCommand}" Background="#34D39915" Foreground="#34D399" BorderBrush="#34D39940" BorderThickness="1" CornerRadius="7" Height="32" Padding="12,0" FontSize="12" FontFamily="{StaticResource FontMain}" Cursor="Hand"/>
+            </Grid>
+        </Border>
+        <Border Grid.Row="1" Padding="20,8" Background="#34D39908" BorderThickness="0,0,0,1" BorderBrush="#34D39920">
+            <StackPanel Orientation="Horizontal" Spacing="8">
+                <TextBlock Text="✅" FontSize="12"/>
+                <TextBlock FontSize="12" FontFamily="{StaticResource FontMain}">
+                    <Run Text="Criterii: Medie ≥ 8.50" Foreground="#34D399"/>
+                    <Run Text=" și " Foreground="#365314"/>
+                    <Run Text="Absențe nemotivate ≤ 40 ore" Foreground="#34D399"/>
+                    <Run Text=" — Funcționalitate F5" Foreground="#2D4A1E"/>
+                </TextBlock>
+            </StackPanel>
+        </Border>
+        <Grid Grid.Row="2">
+            <DataGrid ItemsSource="{Binding Studenti}" AutoGenerateColumns="False" IsReadOnly="True" Background="#0C0F0A" RowBackground="#0E1209" GridLinesVisibility="Horizontal" HorizontalGridLinesBrush="#1A2E10">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Loc 🏆"       Binding="{Binding LocClasament}" Width="70"/>
+                    <DataGridTextColumn Header="Cod"          Binding="{Binding CodStudent}"   Width="110"/>
+                    <DataGridTextColumn Header="Prenume"      Binding="{Binding Prenume}"      Width="150"/>
+                    <DataGridTextColumn Header="Nume"         Binding="{Binding Nume}"         Width="150"/>
+                    <DataGridTextColumn Header="Grupă"        Binding="{Binding Grupa}"        Width="100"/>
+                    <DataGridTextColumn Header="Medie ⭐"     Binding="{Binding Medie, StringFormat={}{0:F2}}" Width="100"/>
+                    <DataGridTextColumn Header="Abs. nemot."  Binding="{Binding OreAbsenteNm}" Width="120"/>
+                </DataGrid.Columns>
+            </DataGrid>
+            <Border IsVisible="{Binding IsLoading}" Background="#B3000000">
+                <TextBlock Text="⏳  Se încarcă..." FontSize="14" Foreground="#34D399" FontFamily="{StaticResource FontMain}" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+        </Grid>
+    </Grid>
+</UserControl>

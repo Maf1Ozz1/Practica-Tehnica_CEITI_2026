@@ -1,0 +1,204 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="ScoalaApp.Views.SplashWindow"
+        Title="ScoalaApp"
+        Width="600" Height="400"
+        WindowStartupLocation="CenterScreen"
+        SystemDecorations="None"
+        TransparencyLevelHint="AcrylicBlur"
+        Background="Transparent"
+        CanResize="False">
+
+    <Window.Styles>
+        <Style Selector="TextBlock.logo-title">
+            <Setter Property="FontSize"   Value="48"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="FontFamily" Value="{StaticResource FontMain}"/>
+            <Setter Property="Foreground" Value="{StaticResource BrushTextPrimary}"/>
+        </Style>
+        <Style Selector="TextBlock.logo-sub">
+            <Setter Property="FontSize"   Value="14"/>
+            <Setter Property="FontWeight" Value="Light"/>
+            <Setter Property="FontFamily" Value="{StaticResource FontMain}"/>
+            <Setter Property="Foreground" Value="{StaticResource BrushTextSecondary}"/>
+            <Setter Property="LetterSpacing" Value="4"/>
+        </Style>
+    </Window.Styles>
+
+    <!-- Fundal principal -->
+    <Border CornerRadius="20" ClipToBounds="True">
+        <Panel>
+
+            <!-- Gradient fundal -->
+            <Border>
+                <Border.Background>
+                    <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,100%">
+                        <GradientStop Color="#0A0E1A" Offset="0"/>
+                        <GradientStop Color="#0D1B2A" Offset="0.5"/>
+                        <GradientStop Color="#0A0E1A" Offset="1"/>
+                    </LinearGradientBrush>
+                </Border.Background>
+            </Border>
+
+            <!-- Cercuri decorative animate (simulate prin Canvas) -->
+            <Canvas ClipToBounds="True">
+                <!-- Cerc mare stanga -->
+                <Ellipse x:Name="Circle1"
+                         Width="300" Height="300"
+                         Canvas.Left="-80" Canvas.Top="-80"
+                         Opacity="0.06">
+                    <Ellipse.Fill>
+                        <RadialGradientBrush>
+                            <GradientStop Color="#00D4FF" Offset="0"/>
+                            <GradientStop Color="Transparent" Offset="1"/>
+                        </RadialGradientBrush>
+                    </Ellipse.Fill>
+                </Ellipse>
+
+                <!-- Cerc mic dreapta sus -->
+                <Ellipse x:Name="Circle2"
+                         Width="200" Height="200"
+                         Canvas.Right="-40" Canvas.Top="-40"
+                         Opacity="0.08">
+                    <Ellipse.Fill>
+                        <RadialGradientBrush>
+                            <GradientStop Color="#7C3AED" Offset="0"/>
+                            <GradientStop Color="Transparent" Offset="1"/>
+                        </RadialGradientBrush>
+                    </Ellipse.Fill>
+                </Ellipse>
+
+                <!-- Cerc jos dreapta -->
+                <Ellipse x:Name="Circle3"
+                         Width="250" Height="250"
+                         Canvas.Right="-60" Canvas.Bottom="-60"
+                         Opacity="0.05">
+                    <Ellipse.Fill>
+                        <RadialGradientBrush>
+                            <GradientStop Color="#00D4FF" Offset="0"/>
+                            <GradientStop Color="Transparent" Offset="1"/>
+                        </RadialGradientBrush>
+                    </Ellipse.Fill>
+                </Ellipse>
+            </Canvas>
+
+            <!-- Linie decorativa orizontala -->
+            <Border Height="1" VerticalAlignment="Center" Margin="0,60,0,0" Opacity="0.1">
+                <Border.Background>
+                    <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,0%">
+                        <GradientStop Color="Transparent" Offset="0"/>
+                        <GradientStop Color="#00D4FF"    Offset="0.5"/>
+                        <GradientStop Color="Transparent" Offset="1"/>
+                    </LinearGradientBrush>
+                </Border.Background>
+            </Border>
+
+            <!-- Continut central -->
+            <StackPanel x:Name="ContentPanel"
+                        VerticalAlignment="Center"
+                        HorizontalAlignment="Center"
+                        Spacing="0"
+                        Opacity="0">
+
+                <!-- Icon hexagon -->
+                <Border Width="80" Height="80"
+                        HorizontalAlignment="Center"
+                        Margin="0,0,0,24">
+                    <Border.Background>
+                        <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,100%">
+                            <GradientStop Color="#00D4FF" Offset="0"/>
+                            <GradientStop Color="#7C3AED" Offset="1"/>
+                        </LinearGradientBrush>
+                    </Border.Background>
+                    <Border CornerRadius="20" ClipToBounds="True">
+                        <Border.Background>
+                            <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,100%">
+                                <GradientStop Color="#00D4FF" Offset="0"/>
+                                <GradientStop Color="#7C3AED" Offset="1"/>
+                            </LinearGradientBrush>
+                        </Border.Background>
+                        <TextBlock Text="S"
+                                   FontSize="36"
+                                   FontWeight="Bold"
+                                   FontFamily="{StaticResource FontMain}"
+                                   Foreground="White"
+                                   HorizontalAlignment="Center"
+                                   VerticalAlignment="Center"/>
+                    </Border>
+                </Border>
+
+                <!-- Titlu -->
+                <TextBlock Classes="logo-title"
+                           HorizontalAlignment="Center">
+                    <Run Text="Scoala" Foreground="{StaticResource BrushTextPrimary}"/>
+                    <Run Text="DB" Foreground="{StaticResource BrushAccent}"/>
+                </TextBlock>
+
+                <!-- Subtitlu -->
+                <TextBlock Classes="logo-sub"
+                           Text="SISTEM DE GESTIUNE ACADEMICA"
+                           HorizontalAlignment="Center"
+                           Margin="0,8,0,0"/>
+
+                <!-- Bara de incarcare -->
+                <Border Margin="0,40,0,0"
+                        Width="280" Height="3"
+                        CornerRadius="2"
+                        Background="#1E3A5F">
+                    <Border x:Name="LoadBar"
+                            HorizontalAlignment="Left"
+                            Width="0" Height="3"
+                            CornerRadius="2">
+                        <Border.Background>
+                            <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,0%">
+                                <GradientStop Color="#00D4FF" Offset="0"/>
+                                <GradientStop Color="#7C3AED" Offset="1"/>
+                            </LinearGradientBrush>
+                        </Border.Background>
+                    </Border>
+                </Border>
+
+                <!-- Text loading -->
+                <TextBlock x:Name="LoadText"
+                           Text="Se initializeaza..."
+                           FontFamily="{StaticResource FontMain}"
+                           FontSize="12"
+                           Foreground="{StaticResource BrushTextMuted}"
+                           HorizontalAlignment="Center"
+                           Margin="0,12,0,0"/>
+            </StackPanel>
+
+            <!-- Versiune si copyright -->
+            <StackPanel VerticalAlignment="Bottom"
+                        HorizontalAlignment="Center"
+                        Margin="0,0,0,20"
+                        Spacing="4">
+                <TextBlock Text="v1.0.0  ·  Practica Tehnologică P-2331"
+                           FontFamily="{StaticResource FontMain}"
+                           FontSize="11"
+                           Foreground="{StaticResource BrushTextMuted}"
+                           HorizontalAlignment="Center"/>
+            </StackPanel>
+
+        </Panel>
+    </Border>
+
+    <!-- Animatii -->
+    <Window.Styles>
+        <Style Selector="StackPanel#ContentPanel">
+            <Style.Animations>
+                <Animation Duration="0:0:0.8" FillMode="Forward" Easing="CubicEaseOut">
+                    <KeyFrame Cue="0%">
+                        <Setter Property="Opacity"            Value="0"/>
+                        <Setter Property="TranslateTransform.Y" Value="30"/>
+                    </KeyFrame>
+                    <KeyFrame Cue="100%">
+                        <Setter Property="Opacity"            Value="1"/>
+                        <Setter Property="TranslateTransform.Y" Value="0"/>
+                    </KeyFrame>
+                </Animation>
+            </Style.Animations>
+        </Style>
+    </Window.Styles>
+
+</Window>

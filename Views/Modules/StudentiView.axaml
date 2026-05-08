@@ -1,0 +1,169 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:ScoalaApp.ViewModels"
+             x:Class="ScoalaApp.Views.Modules.StudentiView"
+             x:DataType="vm:StudentiViewModel">
+    <Grid RowDefinitions="Auto,*,Auto">
+
+        <!-- TOOLBAR: search stanga, actiuni dreapta -->
+        <Border Grid.Row="0" Padding="20,11" Background="#0E1209"
+                BorderThickness="0,0,0,1" BorderBrush="#1A2E10">
+            <Grid ColumnDefinitions="*,Auto">
+                <StackPanel Orientation="Horizontal" Spacing="8">
+                    <Border CornerRadius="8" BorderThickness="1" BorderBrush="#1E3A18" Background="#141A10">
+                        <TextBox Text="{Binding SearchText}" Width="260" Height="34"
+                                 Watermark="🔍  Caută student..."
+                                 Background="Transparent" Foreground="#ECFDF0"
+                                 BorderThickness="0" Padding="10,0" FontSize="12"
+                                 FontFamily="{StaticResource FontMain}"/>
+                    </Border>
+                    <Button Content="Caută" Command="{Binding SearchCommand}"
+                            Background="#4ADE8015" Foreground="#4ADE80"
+                            BorderBrush="#4ADE8040" BorderThickness="1"
+                            CornerRadius="7" Height="34" Padding="14,0" FontSize="12"
+                            FontFamily="{StaticResource FontMain}" Cursor="Hand"/>
+                </StackPanel>
+                <!-- Butoane actiuni DREAPTA toolbar -->
+                <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="8">
+                    <Button Content="✏️ Editează" Command="{Binding EditStudentCommand}"
+                            Background="#141A10" Foreground="#86EFAC"
+                            BorderBrush="#1E3A18" BorderThickness="1"
+                            CornerRadius="7" Height="34" Padding="12,0" FontSize="12"
+                            FontFamily="{StaticResource FontMain}" Cursor="Hand"/>
+                    <Button Content="🚫 Exclude" Command="{Binding ExcludeStudentCommand}"
+                            Background="#F8717115" Foreground="#F87171"
+                            BorderBrush="#F8717140" BorderThickness="1"
+                            CornerRadius="7" Height="34" Padding="12,0" FontSize="12"
+                            FontFamily="{StaticResource FontMain}" Cursor="Hand"/>
+                    <Button Content="＋  Adaugă student" Command="{Binding ShowAddFormCommand}"
+                            CornerRadius="7" Height="34" Padding="14,0" FontSize="12"
+                            FontWeight="Bold" FontFamily="{StaticResource FontMain}" Cursor="Hand">
+                        <Button.Background>
+                            <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,0%">
+                                <GradientStop Color="#4ADE80" Offset="0"/>
+                                <GradientStop Color="#22C55E" Offset="1"/>
+                            </LinearGradientBrush>
+                        </Button.Background>
+                        <Button.Foreground>#0C0F0A</Button.Foreground>
+                    </Button>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <Grid Grid.Row="1">
+            <DataGrid ItemsSource="{Binding Studenti}" SelectedItem="{Binding SelectedStudent}"
+                      AutoGenerateColumns="False" IsReadOnly="True"
+                      Background="#0C0F0A" RowBackground="#0E1209"
+                      GridLinesVisibility="Horizontal" HorizontalGridLinesBrush="#1A2E10">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Cod"        Binding="{Binding CodStudent}" Width="110"/>
+                    <DataGridTextColumn Header="Prenume"    Binding="{Binding Prenume}"    Width="150"/>
+                    <DataGridTextColumn Header="Nume"       Binding="{Binding Nume}"       Width="150"/>
+                    <DataGridTextColumn Header="Grupă"      Binding="{Binding GrupaDenumire}" Width="100"/>
+                    <DataGridTextColumn Header="Email"      Binding="{Binding Email}"      Width="220"/>
+                    <DataGridTextColumn Header="Telefon"    Binding="{Binding Telefon}"    Width="130"/>
+                    <DataGridTextColumn Header="Înregistrat" Binding="{Binding DataInregistrare, StringFormat={}{0:dd.MM.yyyy}}" Width="120"/>
+                </DataGrid.Columns>
+            </DataGrid>
+            <Border IsVisible="{Binding IsLoading}" Background="#B3000000">
+                <TextBlock Text="⏳  Se încarcă..." FontSize="14" Foreground="#4ADE80"
+                           FontFamily="{StaticResource FontMain}"
+                           HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <!-- Form modal -->
+            <Border IsVisible="{Binding ShowForm}" Background="#E6000000">
+                <Border Width="460" HorizontalAlignment="Center" VerticalAlignment="Center"
+                        CornerRadius="16" Padding="26,22" BorderThickness="1">
+                    <Border.Background>
+                        <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,100%">
+                            <GradientStop Color="#141A10" Offset="0"/>
+                            <GradientStop Color="#1A2214" Offset="1"/>
+                        </LinearGradientBrush>
+                    </Border.Background>
+                    <Border.BorderBrush>
+                        <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,100%">
+                            <GradientStop Color="#4ADE8050" Offset="0"/>
+                            <GradientStop Color="#FBBF2430" Offset="1"/>
+                        </LinearGradientBrush>
+                    </Border.BorderBrush>
+                    <StackPanel Spacing="14">
+                        <TextBlock Text="Adaugă / Editează Student" FontSize="15" FontWeight="Bold"
+                                   FontFamily="{StaticResource FontMain}" Foreground="#ECFDF0"/>
+                        <Grid ColumnDefinitions="*,*" RowDefinitions="Auto,Auto,Auto,Auto,Auto">
+                            <TextBlock Grid.Row="0" Grid.Column="0" Text="Cod student" FontSize="11" Foreground="#365314" Margin="0,0,0,4"/>
+                            <TextBox Grid.Row="1" Grid.Column="0" Margin="0,0,8,10"
+                                     Text="{Binding FormStudent.CodStudent}"
+                                     Background="#0E1209" Foreground="#ECFDF0"
+                                     BorderBrush="#1E3A18" CornerRadius="7" Height="34" FontSize="13"
+                                     FontFamily="{StaticResource FontMain}"/>
+                            <TextBlock Grid.Row="0" Grid.Column="1" Text="Grupă" FontSize="11" Foreground="#365314" Margin="0,0,0,4"/>
+                            <ComboBox Grid.Row="1" Grid.Column="1"
+                                      ItemsSource="{Binding Grupe}"
+                                      SelectedValue="{Binding FormStudent.GrupaId}"
+                                      SelectedValueBinding="{Binding GrupaId}"
+                                      DisplayMemberBinding="{Binding Denumire}"
+                                      Background="#0E1209" Foreground="#ECFDF0"
+                                      BorderBrush="#1E3A18" CornerRadius="7" Height="34" HorizontalAlignment="Stretch"/>
+                            <TextBlock Grid.Row="2" Grid.Column="0" Text="Prenume" FontSize="11" Foreground="#365314" Margin="0,0,0,4"/>
+                            <TextBox Grid.Row="3" Grid.Column="0" Margin="0,0,8,10"
+                                     Text="{Binding FormStudent.Prenume}"
+                                     Background="#0E1209" Foreground="#ECFDF0"
+                                     BorderBrush="#1E3A18" CornerRadius="7" Height="34" FontSize="13"
+                                     FontFamily="{StaticResource FontMain}"/>
+                            <TextBlock Grid.Row="2" Grid.Column="1" Text="Nume" FontSize="11" Foreground="#365314" Margin="0,0,0,4"/>
+                            <TextBox Grid.Row="3" Grid.Column="1"
+                                     Text="{Binding FormStudent.Nume}"
+                                     Background="#0E1209" Foreground="#ECFDF0"
+                                     BorderBrush="#1E3A18" CornerRadius="7" Height="34" FontSize="13"
+                                     FontFamily="{StaticResource FontMain}"/>
+                            <TextBlock Grid.Row="4" Grid.Column="0" Text="Email" FontSize="11" Foreground="#365314" Margin="0,4,0,4"/>
+                            <TextBox Grid.Row="4" Grid.Column="0" Margin="0,0,8,0"
+                                     Text="{Binding FormStudent.Email}"
+                                     Background="#0E1209" Foreground="#ECFDF0"
+                                     BorderBrush="#1E3A18" CornerRadius="7" Height="34" FontSize="13"
+                                     FontFamily="{StaticResource FontMain}"/>
+                            <TextBlock Grid.Row="4" Grid.Column="1" Text="Telefon" FontSize="11" Foreground="#365314" Margin="0,4,0,4"/>
+                            <TextBox Grid.Row="4" Grid.Column="1"
+                                     Text="{Binding FormStudent.Telefon}"
+                                     Background="#0E1209" Foreground="#ECFDF0"
+                                     BorderBrush="#1E3A18" CornerRadius="7" Height="34" FontSize="13"
+                                     FontFamily="{StaticResource FontMain}"/>
+                        </Grid>
+                        <Grid ColumnDefinitions="*,Auto,Auto" Margin="0,4,0,0">
+                            <TextBlock Grid.Column="0" Text="Completează toate câmpurile obligatorii."
+                                       FontSize="11" FontFamily="{StaticResource FontMain}"
+                                       Foreground="#365314" VerticalAlignment="Center"/>
+                            <Button Grid.Column="1" Content="Anulează" Command="{Binding CancelFormCommand}"
+                                    Background="#141A10" Foreground="#86EFAC"
+                                    BorderBrush="#1E3A18" BorderThickness="1"
+                                    CornerRadius="7" Height="34" Padding="14,0" Cursor="Hand" Margin="0,0,8,0"
+                                    FontFamily="{StaticResource FontMain}"/>
+                            <Button Grid.Column="2" Content="💾 Salvează" Command="{Binding SaveStudentCommand}"
+                                    CornerRadius="7" Height="34" Padding="14,0" FontWeight="Bold" Cursor="Hand"
+                                    FontFamily="{StaticResource FontMain}">
+                                <Button.Background>
+                                    <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,0%">
+                                        <GradientStop Color="#4ADE80" Offset="0"/>
+                                        <GradientStop Color="#22C55E" Offset="1"/>
+                                    </LinearGradientBrush>
+                                </Button.Background>
+                                <Button.Foreground>#0C0F0A</Button.Foreground>
+                            </Button>
+                        </Grid>
+                    </StackPanel>
+                </Border>
+            </Border>
+        </Grid>
+
+        <!-- Status bar jos -->
+        <Border Grid.Row="2" Padding="20,7" Background="#0A0D08"
+                BorderThickness="0,1,0,0" BorderBrush="#1A2E10"
+                IsVisible="{Binding StatusMsg, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
+            <StackPanel Orientation="Horizontal" Spacing="8">
+                <Ellipse Width="6" Height="6" Fill="#4ADE80" VerticalAlignment="Center"/>
+                <TextBlock Text="{Binding StatusMsg}" FontSize="12"
+                           FontFamily="{StaticResource FontMain}" Foreground="#4ADE80"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</UserControl>

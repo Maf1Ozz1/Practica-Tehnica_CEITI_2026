@@ -1,0 +1,30 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:ScoalaApp.ViewModels"
+             x:Class="ScoalaApp.Views.Modules.ArhivaView"
+             x:DataType="vm:ArhivaViewModel">
+    <Grid RowDefinitions="Auto,*">
+        <Border Grid.Row="0" Padding="20,11" Background="#0E1209" BorderThickness="0,0,0,1" BorderBrush="#1A2E10">
+            <Border Padding="10,0" CornerRadius="7" Background="#F8717115" BorderThickness="1" BorderBrush="#F8717140" HorizontalAlignment="Left">
+                <TextBlock Text="🗄️ Arhivă Studenți Excluși" FontSize="12" FontWeight="SemiBold" FontFamily="{StaticResource FontMain}" Foreground="#F87171" VerticalAlignment="Center" Height="30"/>
+            </Border>
+        </Border>
+        <Grid Grid.Row="1">
+            <DataGrid ItemsSource="{Binding Arhiva}" AutoGenerateColumns="False" IsReadOnly="True" Background="#0C0F0A" RowBackground="#0E1209" GridLinesVisibility="Horizontal" HorizontalGridLinesBrush="#1A2E10">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Cod"           Binding="{Binding CodStudent}"   Width="110"/>
+                    <DataGridTextColumn Header="Prenume"       Binding="{Binding Prenume}"      Width="150"/>
+                    <DataGridTextColumn Header="Nume"          Binding="{Binding Nume}"         Width="150"/>
+                    <DataGridTextColumn Header="Grupă"         Binding="{Binding GrupaDenumire}" Width="100"/>
+                    <DataGridTextColumn Header="Data exclud."  Binding="{Binding DataExcludere, StringFormat={}{0:dd.MM.yyyy}}" Width="120"/>
+                    <DataGridTextColumn Header="Motiv"         Binding="{Binding Motiv}"        Width="*"/>
+                    <DataGridTextColumn Header="Exclus de"     Binding="{Binding ExclusDe}"     Width="120"/>
+                    <DataGridTextColumn Header="Medie finală"  Binding="{Binding MedieFinala, StringFormat={}{0:F2}}" Width="110"/>
+                </DataGrid.Columns>
+            </DataGrid>
+            <Border IsVisible="{Binding IsLoading}" Background="#B3000000">
+                <TextBlock Text="⏳  Se încarcă..." FontSize="14" Foreground="#F87171" FontFamily="{StaticResource FontMain}" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+        </Grid>
+    </Grid>
+</UserControl>

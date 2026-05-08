@@ -1,0 +1,54 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:ScoalaApp.ViewModels"
+             x:Class="ScoalaApp.Views.Modules.RestantieriView"
+             x:DataType="vm:RestantieriViewModel">
+    <Grid RowDefinitions="Auto,*">
+        <Border Grid.Row="0" Padding="20,11" Background="#0E1209"
+                BorderThickness="0,0,0,1" BorderBrush="#1A2E10">
+            <Grid ColumnDefinitions="Auto,*,Auto">
+                <Border Grid.Column="0" Padding="10,0" CornerRadius="7" Background="#F8717115"
+                        BorderThickness="1" BorderBrush="#F8717140">
+                    <TextBlock Text="⚠️ Restanțieri" FontSize="12" FontWeight="SemiBold"
+                               FontFamily="{StaticResource FontMain}"
+                               Foreground="#F87171" VerticalAlignment="Center" Height="30"/>
+                </Border>
+                <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="10" Margin="14,0" VerticalAlignment="Center">
+                    <TextBlock Text="An:" FontSize="11" Foreground="#365314" VerticalAlignment="Center"/>
+                    <TextBox Text="{Binding AnAcademic}" Width="86" Height="30"
+                             Background="#141A10" Foreground="#ECFDF0"
+                             BorderBrush="#1E3A18" CornerRadius="6" FontSize="12"
+                             FontFamily="{StaticResource FontMain}"/>
+                    <TextBlock Text="Sem:" FontSize="11" Foreground="#365314" VerticalAlignment="Center"/>
+                    <NumericUpDown Value="{Binding Semestru}" Minimum="1" Maximum="10"
+                                   Width="68" Height="30" Background="#141A10"
+                                   Foreground="#ECFDF0" BorderBrush="#1E3A18" FontSize="12"/>
+                </StackPanel>
+                <Button Grid.Column="2" Content="🔄  Reîncarcă" Command="{Binding LoadCommand}"
+                        Background="#F8717115" Foreground="#F87171"
+                        BorderBrush="#F8717140" BorderThickness="1"
+                        CornerRadius="7" Height="32" Padding="12,0" FontSize="12"
+                        FontFamily="{StaticResource FontMain}" Cursor="Hand"/>
+            </Grid>
+        </Border>
+        <Grid Grid.Row="1">
+            <DataGrid ItemsSource="{Binding Restantieri}" AutoGenerateColumns="False" IsReadOnly="True"
+                      Background="#0C0F0A" RowBackground="#0E1209"
+                      GridLinesVisibility="Horizontal" HorizontalGridLinesBrush="#1A2E10">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Cod"         Binding="{Binding CodStudent}" Width="110"/>
+                    <DataGridTextColumn Header="Prenume"     Binding="{Binding Prenume}"    Width="150"/>
+                    <DataGridTextColumn Header="Nume"        Binding="{Binding Nume}"       Width="150"/>
+                    <DataGridTextColumn Header="Grupă"       Binding="{Binding Grupa}"      Width="100"/>
+                    <DataGridTextColumn Header="Medie"       Binding="{Binding Medie, StringFormat={}{0:F2}}" Width="90"/>
+                    <DataGridTextColumn Header="Abs. nemot." Binding="{Binding OreAbsenteNm}" Width="120"/>
+                    <DataGridTextColumn Header="Semestru"    Binding="{Binding Semestru}"   Width="80"/></DataGrid.Columns>
+            </DataGrid>
+            <Border IsVisible="{Binding IsLoading}" Background="#B3000000">
+                <TextBlock Text="⏳  Se încarcă..." FontSize="14" Foreground="#F87171"
+                           FontFamily="{StaticResource FontMain}"
+                           HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+        </Grid>
+    </Grid>
+</UserControl>

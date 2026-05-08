@@ -1,0 +1,55 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:ScoalaApp.ViewModels"
+             x:Class="ScoalaApp.Views.Modules.StatisticiView"
+             x:DataType="vm:StatisticiViewModel">
+    <Grid RowDefinitions="Auto,*">
+        <Border Grid.Row="0" Padding="20,11" Background="#0E1209" BorderThickness="0,0,0,1" BorderBrush="#1A2E10">
+            <Grid ColumnDefinitions="Auto,*,Auto">
+                <Border Grid.Column="0" Padding="10,0" CornerRadius="7" Background="#F9731615" BorderThickness="1" BorderBrush="#F9731640">
+                    <TextBlock Text="📊 Statistici Grupe" FontSize="12" FontWeight="SemiBold" FontFamily="{StaticResource FontMain}" Foreground="#F97316" VerticalAlignment="Center" Height="30"/>
+                </Border>
+                <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="10" Margin="14,0" VerticalAlignment="Center">
+                    <TextBlock Text="An:" FontSize="11" Foreground="#365314" VerticalAlignment="Center"/>
+                    <TextBox Text="{Binding AnAcademic}" Width="86" Height="30" Background="#141A10" Foreground="#ECFDF0" BorderBrush="#1E3A18" CornerRadius="6" FontSize="12"/>
+                    <TextBlock Text="Sem:" FontSize="11" Foreground="#365314" VerticalAlignment="Center"/>
+                    <NumericUpDown Value="{Binding Semestru}" Minimum="1" Maximum="10" Width="68" Height="30" Background="#141A10" Foreground="#ECFDF0" BorderBrush="#1E3A18" FontSize="12"/>
+                </StackPanel>
+                <Button Grid.Column="2" Content="🔄  Reîncarcă" Command="{Binding LoadCommand}" Background="#F9731615" Foreground="#F97316" BorderBrush="#F9731640" BorderThickness="1" CornerRadius="7" Height="32" Padding="12,0" FontSize="12" FontFamily="{StaticResource FontMain}" Cursor="Hand"/>
+            </Grid>
+        </Border>
+        <Grid Grid.Row="1" ColumnDefinitions="*,1,*">
+            <Grid Grid.Column="0" RowDefinitions="Auto,*">
+                <Border Grid.Row="0" Padding="20,10" Background="#0A0D08" BorderThickness="0,0,0,1" BorderBrush="#1A2E10">
+                    <StackPanel Orientation="Horizontal" Spacing="8">
+                        <TextBlock Text="📊" FontSize="14"/>
+                        <TextBlock Text="Media pe grupă (F6)" FontSize="13" FontWeight="SemiBold" FontFamily="{StaticResource FontMain}" Foreground="#F97316"/>
+                    </StackPanel>
+                </Border>
+                <DataGrid Grid.Row="1" ItemsSource="{Binding MediiGrupe}" AutoGenerateColumns="False" IsReadOnly="True" Background="#0C0F0A" RowBackground="#0E1209" GridLinesVisibility="Horizontal" HorizontalGridLinesBrush="#1A2E10">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Grupă"        Binding="{Binding Grupa}"      Width="*"/>
+                        <DataGridTextColumn Header="Nr. Studenți" Binding="{Binding NrStudenti}" Width="110"/>
+                        <DataGridTextColumn Header="Medie"        Binding="{Binding MediaGrupa, StringFormat={}{0:F2}}" Width="90"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </Grid>
+            <Border Grid.Column="1" Background="#1A2E10"/>
+            <Grid Grid.Column="2" RowDefinitions="Auto,*">
+                <Border Grid.Row="0" Padding="20,10" Background="#0A0D08" BorderThickness="0,0,0,1" BorderBrush="#1A2E10">
+                    <StackPanel Orientation="Horizontal" Spacing="8">
+                        <TextBlock Text="📋" FontSize="14"/>
+                        <TextBlock Text="Absențe pe grupă (F7)" FontSize="13" FontWeight="SemiBold" FontFamily="{StaticResource FontMain}" Foreground="#FBBF24"/>
+                    </StackPanel>
+                </Border>
+                <DataGrid Grid.Row="1" ItemsSource="{Binding AbsenteGrupe}" AutoGenerateColumns="False" IsReadOnly="True" Background="#0C0F0A" RowBackground="#0E1209" GridLinesVisibility="Horizontal" HorizontalGridLinesBrush="#1A2E10">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Grupă"         Binding="{Binding Grupa}"          Width="*"/>
+                        <DataGridTextColumn Header="Nr. Studenți"  Binding="{Binding NrStudenti}"      Width="110"/>
+                        <DataGridTextColumn Header="Total Abs. Nm" Binding="{Binding TotalAbsenteNm}"  Width="130"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </Grid>
+        </Grid>
+    </Grid>
+</UserControl>

@@ -1,0 +1,232 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:ScoalaApp.ViewModels"
+             x:Class="ScoalaApp.Views.Modules.DashboardView"
+             x:DataType="vm:DashboardViewModel">
+    <ScrollViewer Background="Transparent">
+        <StackPanel Margin="24,20,24,24" Spacing="22">
+
+            <!-- Banner welcome - Blue to Purple gradient -->
+            <Border Padding="24,18" CornerRadius="14" BorderThickness="1">
+                <Border.Background>
+                    <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,0%">
+                        <GradientStop Color="#1E3A8A" Offset="0"/>
+                        <GradientStop Color="#4C1D95" Offset="1"/>
+                    </LinearGradientBrush>
+                </Border.Background>
+                <Border.BorderBrush>
+                    <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,0%">
+                        <GradientStop Color="#818CF8" Offset="0"/>
+                        <GradientStop Color="#A78BFA" Offset="1"/>
+                    </LinearGradientBrush>
+                </Border.BorderBrush>
+                <Grid ColumnDefinitions="*,Auto">
+                    <StackPanel Spacing="4">
+                        <TextBlock FontSize="20" FontWeight="Bold" FontFamily="{StaticResource FontMain}">
+                            <Run Text="Dashboard" Foreground="#FFFFFF"/>
+                            <Run Text=" — An academic 2024–2025" Foreground="#C7D2FE" FontSize="16"/>
+                        </TextBlock>
+                        <TextBlock Text="Semestrul 5 · Toate grupele · Date în timp real"
+                                   FontSize="12" FontFamily="{StaticResource FontMain}" Foreground="#A5B4FC"/>
+                    </StackPanel>
+                    <Border Grid.Column="1" Padding="12,7" CornerRadius="8"
+                            Background="#4C1D9530" BorderThickness="1" BorderBrush="#A78BFA60">
+                        <StackPanel Orientation="Horizontal" Spacing="7">
+                            <Ellipse Width="7" Height="7" Fill="#818CF8" VerticalAlignment="Center"/>
+                            <TextBlock Text="Sistem activ" FontSize="12"
+                                       FontFamily="{StaticResource FontMain}" Foreground="#A78BFA"/>
+                        </StackPanel>
+                    </Border>
+                </Grid>
+            </Border>
+
+            <!-- 5 KPI cards - Deep blue & purple series -->
+            <Grid ColumnDefinitions="*,*,*,*,*">
+                <!-- Studenti -->
+                <Border Grid.Column="0" Margin="0,0,10,0" Padding="18,16" CornerRadius="14" BorderThickness="1">
+                    <Border.Background>
+                        <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,100%">
+                            <GradientStop Color="#0D47A1" Offset="0"/>
+                            <GradientStop Color="#311B92" Offset="1"/>
+                        </LinearGradientBrush>
+                    </Border.Background>
+                    <Border.BorderBrush>
+                        <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,100%">
+                            <GradientStop Color="#42A5F5" Offset="0"/>
+                            <GradientStop Color="#B39DDB" Offset="1"/>
+                        </LinearGradientBrush>
+                    </Border.BorderBrush>
+                    <StackPanel Spacing="10">
+                        <Border Width="38" Height="38" CornerRadius="10" HorizontalAlignment="Left" Background="#42A5F540">
+                            <Border.Effect><DropShadowEffect Color="#818CF8" BlurRadius="8" Opacity="0.4"/></Border.Effect>
+                            <TextBlock Text="👤" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <TextBlock Text="{Binding TotalStudenti}" FontSize="30" FontWeight="Black"
+                                   FontFamily="{StaticResource FontMain}" Foreground="#C7D2FE"/>
+                        <TextBlock Text="Studenți" FontSize="11" FontFamily="{StaticResource FontMain}" Foreground="#A5B4FC"/>
+                        <Border Width="28" Height="2" HorizontalAlignment="Left" CornerRadius="1" Background="#42A5F580"/>
+                    </StackPanel>
+                </Border>
+                <!-- Grupe -->
+                <Border Grid.Column="1" Margin="0,0,10,0" Padding="18,16" CornerRadius="14" BorderThickness="1">
+                    <Border.Background>
+                        <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,100%">
+                            <GradientStop Color="#1565C0" Offset="0"/>
+                            <GradientStop Color="#4527A0" Offset="1"/>
+                        </LinearGradientBrush>
+                    </Border.Background>
+                    <Border.BorderBrush>
+                        <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,100%">
+                            <GradientStop Color="#64B5F6" Offset="0"/>
+                            <GradientStop Color="#CE93D8" Offset="1"/>
+                        </LinearGradientBrush>
+                    </Border.BorderBrush>
+                    <StackPanel Spacing="10">
+                        <Border Width="38" Height="38" CornerRadius="10" HorizontalAlignment="Left" Background="#64B5F540">
+                            <Border.Effect><DropShadowEffect Color="#A78BFA" BlurRadius="8" Opacity="0.4"/></Border.Effect>
+                            <TextBlock Text="🏛️" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <TextBlock Text="{Binding TotalGrupe}" FontSize="30" FontWeight="Black"
+                                   FontFamily="{StaticResource FontMain}" Foreground="#C7D2FE"/>
+                        <TextBlock Text="Grupe" FontSize="11" FontFamily="{StaticResource FontMain}" Foreground="#A5B4FC"/>
+                        <Border Width="28" Height="2" HorizontalAlignment="Left" CornerRadius="1" Background="#64B5F580"/>
+                    </StackPanel>
+                </Border>
+                <!-- Medie -->
+                <Border Grid.Column="2" Margin="0,0,10,0" Padding="18,16" CornerRadius="14" BorderThickness="1">
+                    <Border.Background>
+                        <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,100%">
+                            <GradientStop Color="#1976D2" Offset="0"/>
+                            <GradientStop Color="#5E35B1" Offset="1"/>
+                        </LinearGradientBrush>
+                    </Border.Background>
+                    <Border.BorderBrush>
+                        <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,100%">
+                            <GradientStop Color="#90CAF9" Offset="0"/>
+                            <GradientStop Color="#E1BEE7" Offset="1"/>
+                        </LinearGradientBrush>
+                    </Border.BorderBrush>
+                    <StackPanel Spacing="10">
+                        <Border Width="38" Height="38" CornerRadius="10" HorizontalAlignment="Left" Background="#90CAF940">
+                            <Border.Effect><DropShadowEffect Color="#C084FC" BlurRadius="8" Opacity="0.4"/></Border.Effect>
+                            <TextBlock Text="📈" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <TextBlock Text="{Binding MediaGenerala, StringFormat={}{0:F2}}" FontSize="30" FontWeight="Black"
+                                   FontFamily="{StaticResource FontMain}" Foreground="#E0E7FF"/>
+                        <TextBlock Text="Medie gen." FontSize="11" FontFamily="{StaticResource FontMain}" Foreground="#C7D2FE"/>
+                        <Border Width="28" Height="2" HorizontalAlignment="Left" CornerRadius="1" Background="#90CAF980"/>
+                    </StackPanel>
+                </Border>
+                <!-- Restantieri -->
+                <Border Grid.Column="3" Margin="0,0,10,0" Padding="18,16" CornerRadius="14" BorderThickness="1">
+                    <Border.Background>
+                        <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,100%">
+                            <GradientStop Color="#1E88E5" Offset="0"/>
+                            <GradientStop Color="#6A1B9A" Offset="1"/>
+                        </LinearGradientBrush>
+                    </Border.Background>
+                    <Border.BorderBrush>
+                        <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,100%">
+                            <GradientStop Color="#BBDEFB" Offset="0"/>
+                            <GradientStop Color="#F3E5F5" Offset="1"/>
+                        </LinearGradientBrush>
+                    </Border.BorderBrush>
+                    <StackPanel Spacing="10">
+                        <Border Width="38" Height="38" CornerRadius="10" HorizontalAlignment="Left" Background="#F8717140">
+                            <Border.Effect><DropShadowEffect Color="#F87171" BlurRadius="8" Opacity="0.4"/></Border.Effect>
+                            <TextBlock Text="⚠️" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <TextBlock Text="{Binding NrRestantieri}" FontSize="30" FontWeight="Black"
+                                   FontFamily="{StaticResource FontMain}" Foreground="#FCA5A5"/>
+                        <TextBlock Text="Restanțieri" FontSize="11" FontFamily="{StaticResource FontMain}" Foreground="#FECACA"/>
+                        <Border Width="28" Height="2" HorizontalAlignment="Left" CornerRadius="1" Background="#F8717180"/>
+                    </StackPanel>
+                </Border>
+                <!-- Exclusi -->
+                <Border Grid.Column="4" Padding="18,16" CornerRadius="14" BorderThickness="1">
+                    <Border.Background>
+                        <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,100%">
+                            <GradientStop Color="#0D47A1" Offset="0"/>
+                            <GradientStop Color="#4A148C" Offset="1"/>
+                        </LinearGradientBrush>
+                    </Border.Background>
+                    <Border.BorderBrush>
+                        <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,100%">
+                            <GradientStop Color="#42A5F5" Offset="0"/>
+                            <GradientStop Color="#BA68C8" Offset="1"/>
+                        </LinearGradientBrush>
+                    </Border.BorderBrush>
+                    <StackPanel Spacing="10">
+                        <Border Width="38" Height="38" CornerRadius="10" HorizontalAlignment="Left" Background="#F9731640">
+                            <Border.Effect><DropShadowEffect Color="#F97316" BlurRadius="8" Opacity="0.4"/></Border.Effect>
+                            <TextBlock Text="🗄️" FontSize="18" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <TextBlock Text="{Binding TotalExclusi}" FontSize="30" FontWeight="Black"
+                                   FontFamily="{StaticResource FontMain}" Foreground="#FDBA74"/>
+                        <TextBlock Text="Arhivați" FontSize="11" FontFamily="{StaticResource FontMain}" Foreground="#FED7AA"/>
+                        <Border Width="28" Height="2" HorizontalAlignment="Left" CornerRadius="1" Background="#F9731680"/>
+                    </StackPanel>
+                </Border>
+            </Grid>
+
+            <!-- Info row + Quick actions - Blue/Purple theme -->
+            <Grid ColumnDefinitions="*,260">
+                <Border Grid.Column="0" Margin="0,0,14,0" Padding="20,16" CornerRadius="12"
+                        BorderThickness="1" BorderBrush="#1E3A8A" Background="#0F172A">
+                    <StackPanel Spacing="10">
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <TextBlock Text="ℹ️" FontSize="15"/>
+                            <TextBlock Text="Stare conexiune bază de date" FontSize="13" FontWeight="SemiBold"
+                                       FontFamily="{StaticResource FontMain}" Foreground="#E0E7FF"/>
+                        </StackPanel>
+                        <TextBlock FontSize="12" FontFamily="{StaticResource FontMain}"
+                                   Foreground="#A5B4FC" TextWrapping="Wrap">
+                            Dacă valorile de mai sus afișează 0, verifică connection string-ul
+                            din DatabaseService.cs și asigură-te că SQL Server rulează.
+                        </TextBlock>
+                        <Border Padding="10,7" CornerRadius="7" Background="#4C1D9530"
+                                BorderThickness="1" BorderBrush="#A78BFA60">
+                            <StackPanel Orientation="Horizontal" Spacing="7">
+                                <Ellipse Width="7" Height="7" Fill="#818CF8"/>
+                                <TextBlock Text="ScoalaApp v1.0 pornit · P-2331"
+                                           FontSize="11" FontFamily="{StaticResource FontMain}" Foreground="#A78BFA"/>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+                </Border>
+                <Border Grid.Column="1" Padding="18,16" CornerRadius="12"
+                        BorderThickness="1" BorderBrush="#1E3A8A" Background="#0F172A">
+                    <StackPanel Spacing="10">
+                        <TextBlock Text="⚡ Acțiuni rapide" FontSize="12" FontWeight="SemiBold"
+                                   FontFamily="{StaticResource FontMain}" Foreground="#C7D2FE"/>
+                        <Border Padding="10,9" CornerRadius="7" Background="#3B82F620"
+                                BorderThickness="1" BorderBrush="#60A5FA40" Cursor="Hand">
+                            <StackPanel Orientation="Horizontal" Spacing="8">
+                                <TextBlock Text="👤" FontSize="13"/>
+                                <TextBlock Text="Studenți" FontSize="12"
+                                           FontFamily="{StaticResource FontMain}" Foreground="#E0E7FF"/>
+                            </StackPanel>
+                        </Border>
+                        <Border Padding="10,9" CornerRadius="7" Background="#4C1D9530"
+                                BorderThickness="1" BorderBrush="#A78BFA60" Cursor="Hand">
+                            <StackPanel Orientation="Horizontal" Spacing="8">
+                                <TextBlock Text="🏆" FontSize="13"/>
+                                <TextBlock Text="Clasament" FontSize="12"
+                                           FontFamily="{StaticResource FontMain}" Foreground="#E0E7FF"/>
+                            </StackPanel>
+                        </Border>
+                        <Border Padding="10,9" CornerRadius="7" Background="#F9731620"
+                                BorderThickness="1" BorderBrush="#FB923C40" Cursor="Hand">
+                            <StackPanel Orientation="Horizontal" Spacing="8">
+                                <TextBlock Text="📄" FontSize="13"/>
+                                <TextBlock Text="Export rapoarte" FontSize="12"
+                                           FontFamily="{StaticResource FontMain}" Foreground="#E0E7FF"/>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+                </Border>
+            </Grid>
+
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>
